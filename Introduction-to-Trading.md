@@ -53,9 +53,10 @@ knowledge that you will be losing money on trades - <i>constantly</i>. Each trad
 idea of a trading strategy is to improve these odds in your favour with an understanding of the markets.
 However good your strategy is though, it will lose money as well as make money. The actual amount of money you can expect to make overall is based on how well your strategy
 improves the odds.
-<div class="well">
-For example, if you can improve the odds on each trade to 60/40, after 10 trades your profit will actually be that of just 2 trades (6-4).
 
+<blockquote>
+For example, if you can improve the odds on each trade to 60/40, after 10 trades your profit will actually be that of just 2 trades (6-4).
+</blockquote>
 
 
 
