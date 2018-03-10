@@ -132,7 +132,7 @@ your strategies.</p>
 <p>A very common pattern is the triangle. It occurs in all time periods, whether looking at daily, hourly or minute candles and the more well established the
 triangle becomes, the better the probability of a sustained breakout.</p>
 <p><code>GBP/USD Hourly Chart - Jan/Feb 2018</code></p>
-<img class="thumbnail img-responsive" src="images/chart01.gif">
+[[https://github.com/robindrew/robindrew-trading/blob/master/src/main/resources/images/chart01.gif]]
 <ol>
 <li>Thu 11th Jan @ 1pm - The triangle formation began.</li>
 <li>Thu 22nd Feb - The triangle is clearly established and a (very minor) false breakout occurs.</li>
@@ -144,10 +144,10 @@ bottom, allowing for the false breakout. I personally entered the trade just aft
 Only the major currency pairs typically have this level of accuracy. In case you think this is just a one-off, check the following charts out:</p>
 
 <p><code>GBP/USD Hourly Chart - Tue 28th Nov -> Wed 27th Dec 2017</code></p>
-<img class="thumbnail img-responsive" src="images/chart02.gif">
+[[https://github.com/robindrew/robindrew-trading/blob/master/src/main/resources/images/chart02.gif]]
 
 <p><code>GBP/USD 4 Hourly Chart - Wed 21st Jul -> Thu 16th Nov 2017</code></p>
-<img class="thumbnail img-responsive" src="images/chart03.gif">
+[[https://github.com/robindrew/robindrew-trading/blob/master/src/main/resources/images/chart03.gif]]
 
 <p>All this being said, do not get so obsessed with one or more patterns to the extent you start seeing patterns where there are none or where they are only very weakly established.
 This is one of the many classic mistakes that cause inexperienced traders to fail.</p>
