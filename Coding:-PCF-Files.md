@@ -1,1 +1,1 @@
-The PCF (Price Candle Format) file format is a custom binary format I invented for storing price candles. It allows price candles to be read or written very quickly while resulting in files that are orders of magnitude smaller than your typical Excel CSV formatted text file.
+The **PCF** (Price Candle Format) file format is a custom binary format I invented for storing price candles. It allows price candles to be read or written very quickly while resulting in files that are orders of magnitude smaller than your typical Excel CSV formatted text file.
