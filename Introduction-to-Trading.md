@@ -4,7 +4,6 @@
 
 <!-- TITLE -->
 <div class="col-md-12">
-<h3><span class="glyphicon glyphicon-info-sign"></span> Info</h3>
 <p>This section provides an overview of trading the markets using a spread betting platform.</p>
 </div>
 
