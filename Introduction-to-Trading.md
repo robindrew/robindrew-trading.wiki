@@ -1,15 +1,7 @@
-<html>
-
-<body>
-
-<!-- TITLE -->
-<div class="col-md-12">
-<p>This section provides an overview of trading the markets using a spread betting platform.</p>
-</div>
+This section provides an overview of trading the markets using a spread betting platform.
 
 
-<div class="col-md-12">
-<h4>Trading VS Investing</h4>
+### Trading VS Investing
 <p>Both trading and investing are methods for making money from the financial markets.</p>
 <ul>
 <li><b>Investing</b> - the accumulation of wealth by gradually buying and holding a portfolio of shares and other investment instruments.</li>
