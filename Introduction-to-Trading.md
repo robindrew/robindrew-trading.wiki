@@ -125,6 +125,7 @@ I do not intend to detail each of these patterns, however I will provide a recen
 ### Triangle Pattern <small>Technical Pattern</small>
 A very common pattern is the triangle. It occurs in all time periods, whether looking at daily, hourly or minute candles and the more well established the
 triangle becomes, the better the probability of a sustained breakout.
+
 <code>GBP/USD Hourly Chart - Jan/Feb 2018</code>
 [[https://github.com/robindrew/robindrew-trading/blob/master/src/main/resources/images/chart01.gif]]
 
