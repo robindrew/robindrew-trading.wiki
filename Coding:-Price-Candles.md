@@ -7,7 +7,7 @@ Price candles are represented by the **IPriceCandle** class. A price candle cons
 * Open Date/Time
 * Close Date/Time
 
-In the API, all prices are represented as whole numbers. This allows for significan optimization of memory when serializing and persisting the data. It does however mean that a simple
+In the API, all prices are represented as whole numbers. This allows for significant optimization of memory when serializing and persisting the data. It does however mean that a simple
 transform is required to convert any given price to its corresponding **double** or **BigDecimal** representation where necessary.
 
 There are a lot of classes included in the API for manipulating price candles.
