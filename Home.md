@@ -2,34 +2,6 @@
 
 <body>
 
-<!-- START CONTAINER -->
-<div class="container">
-
-
-<!-- NAV BAR -->
-<nav class="navbar navbar-default">
-<div class="container-fluid">
-<div class="navbar-header">
-<a class="navbar-brand" href="/">${serviceName} #${serviceInstance}</a>
-</div>
-<ul class="nav navbar-nav">
-<li class="active"><a href="/Info"><span class="glyphicon glyphicon-info-sign"></span> Info</a></li>
-<li><a href="/Accounts"><span class="glyphicon glyphicon-piggy-bank"></span> Accounts</a></li>
-<li><a href="/Positions"><span class="glyphicon glyphicon-list-alt"></span> Positions</a></li>
-<li><a href="/Instruments"><span class="glyphicon glyphicon-globe"></span> Instruments</a></li>
-<li><a href="/History"><span class="glyphicon glyphicon-signal"></span> History</a></li>
-</ul>
-<ul class="nav navbar-nav navbar-right">
-<li><a href="#">${environment}</a></li>
-</ul>
-</div><!-- /.container-fluid -->
-</nav>
-<!-- NAV BAR -->
-
-
-<!-- START ROW -->
-<div class="row">
-
 <!-- TITLE -->
 <div class="col-md-12">
 <h3><span class="glyphicon glyphicon-info-sign"></span> Info</h3>
@@ -215,19 +187,5 @@ the most accurate results from your backtesting algorithm.</p>
 <hr/>
 </div>
 
-
-<!-- END ROW -->
-</div>
-
-<!-- END CONTAINER -->
-</div>
-
-
-
-<!-- JavaScript -->
-<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.js"></script>
-<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.js" ></script>
-<script>
-</script>
 </body>
 </html>
