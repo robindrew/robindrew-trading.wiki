@@ -24,8 +24,12 @@ Because price candles stored in PCF files are split by month, it is a lot more e
     IPcfSourceManager manager = new PcfFileManager(...);
     
     // Get the source set for the instrument you are interested in
-    IInstrument instrument = Instruments.FTSE_100;
-    IPcfSourceSet sourceSet = manager.getSourceSet(instrument, TradeDataProvider.IGINDEX);
+    IPcfSourceSet sourceSet = manager.getSourceSet(Instruments.FTSE_100, TradeDataProvider.IGINDEX);
     
     // Access only files in the date range you are interested in
+    LocalDateTime from = LocalDateTime.of(2016, 01, 01, 0, 0);
+    LocalDateTime to = LocalDateTime.of(2016, 03, 01, 23, 59);
+    Set<? extends IPcfSource> files = sourceSet.getSources(from, to);
     
+    // Create the stream source ready for processing
+    IPriceCandleStreamSource source = new PcfSourcesStreamSource(files);
