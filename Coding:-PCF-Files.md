@@ -2,4 +2,6 @@ The **PCF** (Price Candle Format) file format is a custom binary format I invent
 
 Each file contains a months worth of 1 minute price candles sorted in time order. The filename will simply be the date of the contents of the file:
 
-`For example: 2016-03-24.pcf`
+<blockquote>
+For example: 2016-03-24.pcf
+</blockquote>
