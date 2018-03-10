@@ -5,3 +5,16 @@ Each file contains a months worth of 1 minute price candles sorted in time order
 <blockquote>
 For example: 2016-03-24.pcf
 </blockquote>
+
+When loading in PCF files, you use an instance of the **PcfFileManager**. This class handles locating and loading files from a single directory. It makes assumptions as to the directory structure:
+
+1. The first level of sub-directories is the names of providers, e.g. **HISTDATA**
+2. The second level of sub-directories is the names of instrument types, e.g. **CURRENCIES**
+3. The third level of sub-directories is the names of individual instruments, e.g. **USDJPY**
+
+<blockquote>
+For example, if you wanted to gain access to price candles you stored in PCF files built from IG Index data for the forex pair GBPUSD, the directory structure the PcfFileManager would access would be:
+
+/IGINDEX/CURRENCIES/GBPUSD/*.pcf
+
+</blockquote>
