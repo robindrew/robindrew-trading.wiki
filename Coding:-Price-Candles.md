@@ -27,12 +27,13 @@ The **PriceCandleDirectoryStreamSource** is the primary method for reading candl
 It is very common to receive historic data in an Excel friendly CSV one-candle-per-line format.
 The source requires that a parser is supplied to transform each line in the file to a candle.
 
+```javascript
      // Create the line parser
      String directory = "c:\\data\\EURUSD.txt";
      IPriceCandleLineParser parser = new PriceCandleLineParser();
      ILineFilter filter = new DeclineSetFilter();
      IPriceCandStreamSource source = new PriceCandleDirectoryStreamSource(directory, parser, filter);
-
+```
 To read candles from PCF files, read the page on [PCF Files](https://github.com/robindrew/robindrew-trading/wiki/Coding:-PCF-Files).
 
 
