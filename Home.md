@@ -1,22 +1,5 @@
 <html>
 
-
-<head>
-<title>${title}</title>
-
-<!-- CSS -->
-<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
-<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap-theme.min.css">
-
-<style>
-body { padding-top: 10px; }
-.top-spacer {padding-top: 10px; }]
-</style>
-
-
-</head>
-
-
 <body>
 
 <!-- START CONTAINER -->
