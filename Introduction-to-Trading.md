@@ -20,7 +20,7 @@
 
 <div class="col-md-12">
 <h4>Trading VS Spread Betting</h4>
-<p>Spread betting is very similar to trading in most respects. It involves taking long or short positions in the same instruments using margin and attempting to profit from price movements.
+<p>Spread betting is very similar to trading in most respects. It involves taking large long or short positions in the same instruments using leverage and attempting to profit from price movements.
 The most obvious difference between the two is that in spread betting the underlying instrument is never owned. You are simply 'betting' on the direction of the price movement.
 Because of this, spread betting is officially classed as gambling, so currently <b>all profits are tax free</b>.</p>
 <p>Due to the fact that the two are so similar, and given the stigma attached to the term 'Betting', I will use the term 'Trading' for the rest of this article although I am
