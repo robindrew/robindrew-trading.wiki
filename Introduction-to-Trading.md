@@ -72,11 +72,13 @@ and it may be more appropriate to restrict your trading to 2% or 1% depending on
 * 1% loss per trade = 100 trades to lose all your money
 
 
-`For example:
+<blockquote>
+For example:
 
 * £10,000 funding, with a 60/40 profit/loss ratio and risking 5% loss per trade = £1000 profit for every 10 trades
 * £40,000 funding, with a 60/40 profit/loss ratio and risking 4% loss per trade = £3200 profit for every 10 trades
-* £100,000 funding, with a 60/40 profit/loss ratio and risking 3% loss per trade = £6000 profit for every 10 trades`
+* £100,000 funding, with a 60/40 profit/loss ratio and risking 3% loss per trade = £6000 profit for every 10 trades
+</blockquote>
 
 Note that the £6000 income from the third example above is tax free and if it was all you made each month, it is the equivalent to a £115,000 a year salary!
 
