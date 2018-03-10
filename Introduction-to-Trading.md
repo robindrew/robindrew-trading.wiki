@@ -45,7 +45,7 @@ then opens at a different price when trading commences the following day. The ca
 Be aware though that minor pairs with less liquidity are more at risk.
 <li><b>Shares</b> - Shares are much more at risk from gapping, and any strategy involving them must take in to account the possibility of a sudden overnight shift in price,
 typically due to news associated with them.</li>
-<li><b>Indices</b> - As indices are a basket of shares, although there is a slightly increased risk of gapping, the size of an gap will be much less as it is offset by the other
+<li><b>Indices</b> - As indices are a basket of shares, although there is a slightly increased risk of gapping overall, the size of any gap will be much less as it is offset by the other
 shares in the basket (assuming they have not all suffered a gap at the same time!).</li>  
 <li><b>Commodities</b> - Similar to shares, commodities have a greater risk of gapping. They are however traded in high volumes, and the resulting liquidity makes them quite appealing
 to trade.</li>
