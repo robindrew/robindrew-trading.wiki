@@ -1,0 +1,1 @@
+Backtesting is an essential part of algorithmic trading. This particular part of the project is under continuous development and is evolving rapidly.
