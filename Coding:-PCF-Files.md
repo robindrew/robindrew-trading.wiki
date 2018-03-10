@@ -18,4 +18,14 @@ For example, if you wanted to gain access to price candles you stored in PCF fil
 /IGINDEX/CURRENCIES/GBPUSD/*.pcf
 </blockquote>
 
-Once
+Because price candles stored in PCF files are split by month, it is a lot more efficient to access the files by asking for a date range (assuming you don't just want all available dates).
+
+    // Create the file manager
+    IPcfSourceManager manager = new PcfFileManager(...);
+    
+    // Get the source set for the instrument you are interested in
+    IInstrument instrument = Instruments.FTSE_100;
+    IPcfSourceSet sourceSet = manager.getSourceSet(instrument, TradeDataProvider.IGINDEX);
+    
+    // Access only files in the date range you are interested in
+    
