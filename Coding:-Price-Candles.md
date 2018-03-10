@@ -27,7 +27,7 @@ The **PriceCandleDirectoryStreamSource** is the primary method for reading candl
 It is very common to receive historic data in an Excel friendly CSV one-candle-per-line format.
 The source requires that a parser is supplied to transform each line in the file to a candle.
 
-```javascript
+```java
 // Create the line parser
 String directory = "c:\\data\\EURUSD.txt";
 IPriceCandleLineParser parser = new PriceCandleLineParser();
@@ -45,20 +45,21 @@ This is the most frequently used sink as it is used to aggregate the source tick
 The **PriceCandleFilteredStreamSource** allows you to filter out candles based on certain criteria.
 This is most often used to filter within a given date range.
 
-    // Create a source over a file or streaming price from a provider
-    IPriceCandStreamSource source = ...
-    
-    // Wrap the source with an aggregator which produces hourly candles
-    source = new PriceCandleIntervalStreamSource(source, PriceCandleIntervals.HOURLY);
-    
-    // Wrap the source with a filter to produce only candles for the year 2017
-    LocalDate from = LocalDate.of(2017, 01, 01);
-    LocalDate to = LocalDate.of(2017, 12, 31);
-    source = new PriceCandleFilteredStreamSource(source, new PriceCandleDateFilter(from, to));
-    
-    // Wrap the source to log every 100th candle (so we can see progress in the log file)
-    source = new PriceCandleLoggedStreamSource(source, 100);
+```java
+// Create a source over a file or streaming price from a provider
+IPriceCandStreamSource source = ...
 
+// Wrap the source with an aggregator which produces hourly candles
+source = new PriceCandleIntervalStreamSource(source, PriceCandleIntervals.HOURLY);
+
+// Wrap the source with a filter to produce only candles for the year 2017
+LocalDate from = LocalDate.of(2017, 01, 01);
+LocalDate to = LocalDate.of(2017, 12, 31);
+source = new PriceCandleFilteredStreamSource(source, new PriceCandleDateFilter(from, to));
+
+// Wrap the source to log every 100th candle (so we can see progress in the log file)
+source = new PriceCandleLoggedStreamSource(source, 100);
+```
 
 ### Processing Candles
 
@@ -69,15 +70,16 @@ For live price handling, this interface will be driven directly by the price str
 
 For backtesting, this interface will be driven from a **IPriceCandStreamSource** streaming historic candles from local files or a database.
 
+```java
+// For backtesting we firstly create a source of candles from historic data files 
+IPriceCandStreamSource source = ...
 
-    // For backtesting we firstly create a source of candles from historic data files 
-    IPriceCandStreamSource source = ...
-    
-    // Create the strategy we want to apply to the historic data
-    ITradingStrategy sink = ...
-    
-    // Pipe the historic candles in to our trading strategy and see what happens!
-    new PriceCandleStreamPipe(source, sink).pipe();
+// Create the strategy we want to apply to the historic data
+ITradingStrategy sink = ...
+
+// Pipe the historic candles in to our trading strategy and see what happens!
+new PriceCandleStreamPipe(source, sink).pipe();
+```
 
 
 
