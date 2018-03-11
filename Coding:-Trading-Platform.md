@@ -5,4 +5,6 @@ The **ITradingPlatform** class provides an interface to the functionality of a t
 * Historic Price Search
 * Live Streaming Prices
 
-As well as implementations for various providers, as you would expect there is an implementation for backtesting **BacktestTradingPlatform**. For more information see [Coding: Backtesting](https://github.com/robindrew/robindrew-trading/wiki/Coding:-Backtesting)
+As well as implementations for various providers, as you would expect there is an implementation for backtesting **BacktestTradingPlatform**. For more information see [Coding: Backtesting](https://github.com/robindrew/robindrew-trading/wiki/Coding:-Backtesting).
+
+Currently there is only one provider implementation: IG Index (see project [robindrew-trading-igindex](https://github.com/robindrew/robindrew-trading-igindex))
