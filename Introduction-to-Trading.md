@@ -163,7 +163,6 @@ Indicators typically produce **buy or sell signals**, giving traders a hint at t
 indicators to choose from, although a great many of them are very similar. Keep it simple and backtest thoroughly to understand the benefits and possible issues with indicators.
 
 
-
 ### Backtesting
 A fundamental part of formulating any trading strategy is backtesting - that is applying your strategy to historic data for the instruments you are interested in trading against it.
 You will want to get access to data with as much detail as possible.
@@ -176,3 +175,7 @@ you should always take a worst-case approach to processing the candle.
 
 Data that is any coarser than this is almost certainly not worth using for backtesting. You really need to the finest level of detail you can get access to in order to guarantee
 the most accurate results from your backtesting algorithm. 
+
+
+### It Takes Time
+I have read over and over that to become a successful trader you must invest a **LOT** of time in learning about trading and the markets. The majority of traders fail very quickly when they first start, some in truly spectacular fashion, because they simply have not put in enough effort to understand the markets and are burned badly. Trading requires commitment, determination and discipline and most of all time.
