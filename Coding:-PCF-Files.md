@@ -6,7 +6,7 @@ Each file contains a months worth of 1 minute price candles sorted in time order
 For example: 2016-03-24.pcf
 </blockquote>
 
-When loading in PCF files, you use an instance of the **PcfFileManager**. This class handles locating and loading files from a single directory. It makes assumptions as to the directory structure:
+When loading in PCF files, you use an instance of the [PcfFileManager](https://htmlpreview.github.io/?https://raw.githubusercontent.com/robindrew/robindrew-javadoc/master/com/robindrew/trading/price/candle/format/pcf/source/file/PcfFileManager.html). This class handles locating and loading files from a single directory. It makes assumptions as to the directory structure:
 
 1. The first level of sub-directories is the names of providers, e.g. **HISTDATA**
 2. The second level of sub-directories is the names of instrument types, e.g. **CURRENCIES**
