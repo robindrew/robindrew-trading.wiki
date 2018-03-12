@@ -181,6 +181,7 @@ the most accurate results from your backtesting algorithm.
 I have read over and over that to become a successful trader you must invest a **LOT** of time in learning about trading and the markets. The majority of traders fail very quickly when they first start, some in truly spectacular fashion, because they simply have not put in enough effort to understand the markets and are burned badly.
 
 1. Understand how FX, Indices, Shares & Commodities differ and select just one category to study in detail before you even consider placing a trade.
-2. Read as much as you can about the instruments you will be trading, trying to find articles by genuinely successful traders (there is a lot of hot air out there) and experiment with any that catch your attention to see if they work and suit your risk attitude.
-3. Don't bother with expensive courses, there is such a wealth of information out there these are just a waste of money.
-4. Never believe any traders who are on to a sure thing, by preference study strategies from those whom are making a modest but healthy profit as they are more likely the real thing.
+2. Don't bother with expensive courses, there is such a wealth of information out there these are just a waste of money.
+3. Read as much as you can about the instruments you will be trading, trying to find articles by genuinely successful traders (there is a lot of hot air out there) and experiment with any that catch your attention to see if they work and suit your risk attitude.
+4. Never believe any traders who are on to a sure thing or making incredible profits, by preference study strategies from those whom are making a modest profit overall as they are more likely the real thing.
+5. Try to understand what **your** trading style is. Fundamental or Technical? Risk taker? Emotional? Understand where you strengths lie and what your weaknesses are and do your best to compensate for these.
