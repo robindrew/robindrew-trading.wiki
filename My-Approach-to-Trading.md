@@ -1,1 +1,9 @@
-I actually started investigating trading in 2009.
+## Introduction
+I actually started to investigate trading in 2009. I started my first job at an investment bank in IT the year before only to find myself watching with disbelief as the financial system collapsed. I was one of the lucky ones, working on a Bond trading system that was actually kept by Commerzbank when my bank, Dresdner Kleinwort, was acquired by them. However it was numbing to see whole banks of desks suddenly vacated overnight. Over the course of a few months, half the floor I was working on was empty.
+
+But through all this I was constantly bombarded by financial news from the TV screens set up all around the office. In particular one thing I noticed was that some index called the Dow Jones Industrial Average was dropping like a stone. With all the uncertainty for our jobs, I started wondering if there was actually money to be made by such violent shifts in the stock market. I rather halfheartedly started investigating the world of spread betting and how it can be utilized to make money on falling stocks as well as rising ones.
+
+But the time was not right for me. Of the many things I read, I realised that to actually make money through trading you needed not only a solid trading strategy, but a significant amount of initial funds with which to trade. One thing I did not have! I dabbled a little with trades on the FTSE 100, but ended up losing as much money as I made. I just didn't have the time to invest, to be there to respond to price movements as they happened. In addition, being a software developer, I wanted to write automated software to make my life easier. But there was no API access to these systems, so I gave up and moved on...
+
+Over a year ago now though my interest was briefly kindled in the wake of the Brexit announcement. I wondered what would be happening in the markets in response and when I noticed the pound dropping against the dollar I started looking at what was new in the world of spread betting. I quickly discovered that several companies were offering API access to their trading systems and my interest grew...
+
