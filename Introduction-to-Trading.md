@@ -33,13 +33,13 @@ expected to get, and the actual price the trade executed at, is called slippage 
 * **Gapping** - When entering a trade, you need to understand the underlying instrument as much as possible. Gapping is the situation where an instrument closed at one price,
 then opens at a different price when trading commences the following day. The can lead to serious losses if not sufficiently allowed for in your trading strategy.
 
-* **Forex** - As the currency markets are generally 24/7, and due to the liquidity, you are least likely to have any gapping with the major currency pairs.
+  * **Forex** - As the currency markets are generally 24/7, and due to the liquidity, you are least likely to have any gapping with the major currency pairs.
 Be aware though that minor pairs with less liquidity are more at risk.
-* **Shares** - Shares are much more at risk from gapping, and any strategy involving them must take in to account the possibility of a sudden overnight shift in price,
+  * **Shares** - Shares are much more at risk from gapping, and any strategy involving them must take in to account the possibility of a sudden overnight shift in price,
 typically due to news associated with them.
-* **Indices** - As indices are a basket of shares, although there is a slightly increased risk of gapping overall, the size of any gap will be much less as it is offset by the other
+  * **Indices** - As indices are a basket of shares, although there is a slightly increased risk of gapping overall, the size of any gap will be much less as it is offset by the other
 shares in the basket (assuming they have not all suffered a gap at the same time!).  
-* **Commodities** - Similar to shares, commodities have a greater risk of gapping. They are however traded in high volumes, and the resulting liquidity makes them quite appealing
+  * **Commodities** - Similar to shares, commodities have a greater risk of gapping. They are however traded in high volumes, and the resulting liquidity makes them quite appealing
 to trade.
 
 
