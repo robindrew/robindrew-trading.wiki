@@ -1,0 +1,1 @@
+I actually started investigating trading in 2009.
