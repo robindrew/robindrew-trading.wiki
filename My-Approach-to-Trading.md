@@ -7,3 +7,11 @@ But the time was not right for me. Of the many things I read, I realised that to
 
 Over a year ago now though my interest was briefly kindled in the wake of the Brexit announcement. I wondered what would be happening in the markets in response and when I noticed the pound dropping against the dollar I started looking at what was new in the world of spread betting. I quickly discovered that several companies were offering API access to their trading systems and my interest grew...
 
+## Technical Analysis
+Each trader has their own approach to trading. For me it was always going to be heavily biased towards technical analysis. As a software developer I knew from the outset I would want to be able to automate my trading to the greatest degree possible. But minimal interaction with the trades would mean I needed to come up with a system based on charting alone. So I dusted off the few books I bought on Technical Analysis all those years ago, and looked for techniques that I could use and appealed to me personally.
+
+The one the jumped out at me relatively quickly and has been a bit of an obsession ever since, was the triangle pattern. With a demo account on IG index, I could browse through recent price history at multiple time scales and look for the various patterns. The one I kept finding time and again was the triangle, where prices fluctuate in an ever decreasing range until they suddenly break out. Whether they break high or low, you just run with it and attempt to make money from the sudden price movement.
+
+I have been able to make money on this particular pattern on the few occasions and have used it as the basis for my first trading strategy.
+
+
