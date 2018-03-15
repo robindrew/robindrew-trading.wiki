@@ -10,8 +10,14 @@ Over a year ago now though my interest was briefly kindled in the wake of the Br
 ## Technical Analysis
 Each trader has their own approach to trading. For me it was always going to be heavily biased towards technical analysis. As a software developer I knew from the outset I would want to be able to automate my trading to the greatest degree possible. But minimal interaction with the trades would mean I needed to come up with a system based on charting alone. So I dusted off the few books I bought on Technical Analysis all those years ago, and looked for techniques that I could use and appealed to me personally.
 
-The one the jumped out at me relatively quickly and has been a bit of an obsession ever since, was the triangle pattern. With a demo account on IG index, I could browse through recent price history at multiple time scales and look for the various patterns. The one I kept finding time and again was the triangle, where prices fluctuate in an ever decreasing range until they suddenly break out. Whether they break high or low, you just run with it and attempt to make money from the sudden price movement.
+### The Triangle Pattern
+The one the jumped out at me relatively quickly and has been a bit of an obsession ever since, was the triangle pattern. With a demo account on IG index, I would browse through recent price history at multiple time scales and look for the various patterns. The one I kept finding time and again was the triangle, where prices fluctuate in an ever decreasing range until they suddenly break out. Whether they break high or low, you just run with it and attempt to make money from the sudden price movement.
 
-I have been able to make money on this particular pattern on the few occasions and have used it as the basis for my first trading strategy.
+I have been able to make money fairly consistently on this particular pattern and have used it as the basis for my first automated trading strategy. From looking at the chart below, you can see there are two main hurdles to overcome to identify a triangle. Firstly you need to be able identify the key high and low pivot points on the chart. Then you need to be able to draw a best fit line through the highs and lows respectively and identify if they are forming a triangle. 
+
+[[https://github.com/robindrew/robindrew-trading/blob/master/src/main/resources/images/chart01.gif]]
+
+Importantly there must be at least three highs and three lows defining the triangle to be sure it is firmly established. A more weakly established triangle can still be traded, but the risk increases accordingly. In this particular example the pivot points defining the triangle are very well established when break out finally occurs.
+
 
 
