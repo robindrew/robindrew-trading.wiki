@@ -1,4 +1,4 @@
-Price candles are represented by the [IPriceCandle](https://htmlpreview.github.io/?https://raw.githubusercontent.com/robindrew/robindrew-javadoc/master/com/robindrew/trading/price/candle/IPriceCandle.html) class. A price candle consists of:
+Price candles are represented by the [IPriceCandle](https://htmlpreview.github.io/?https://raw.githubusercontent.com/robindrew/robindrew-javadoc/master/docs/com/robindrew/trading/price/candle/IPriceCandle.html) class. A price candle consists of:
 
 * Open Price
 * High Price
