@@ -34,7 +34,7 @@ IPriceCandleLineParser parser = new PriceCandleLineParser();
 ILineFilter filter = new DeclineSetFilter();
 IPriceCandStreamSource source = new PriceCandleDirectoryStreamSource(directory, parser, filter);
 ```
-To read candles from PCF files, read the page on [PCF Files](https://github.com/robindrew/robindrew-trading/wiki/Coding:-PCF-Files).
+To read candles from PCF files, read the page on [PCF Files](https://github.com/robindrew/robindrew-trading/wiki/PCF-Files).
 
 
 ### Filtering & Transforming
