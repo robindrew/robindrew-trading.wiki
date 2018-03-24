@@ -7,4 +7,8 @@ The **ITradingPlatform** class provides an interface to the functionality of a t
 
 As well as implementations for various providers, as you would expect there is an implementation for backtesting **BacktestTradingPlatform**. For more information see [Backtesting](https://github.com/robindrew/robindrew-trading/wiki/Backtesting).
 
-Currently there is only one provider implementation: **IG Index** ([robindrew-trading-igindex](https://github.com/robindrew/robindrew-trading-igindex)). An implementation for **FXCM** is under development.
+Currently there are two provider implementations:
+* **IG Index** ([robindrew-trading-igindex](https://github.com/robindrew/robindrew-trading-igindex)).
+* **Active Tick** ([robindrew-trading-activetick](https://github.com/robindrew/robindrew-trading-activetick)) (streaming and historic prices only).
+
+An implementation for **FXCM** is under development.
