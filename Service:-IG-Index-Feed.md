@@ -1,4 +1,4 @@
-The IG Index Feed service is intended as a lightweight subscriber to all the instruments you are interested in from your IG Index account. You configure the various Indices, Currencies, Commodities and Shares you want to trade (or are intending to trade in the near future) and the service does the rest.
+The [IG Index Feed](https://github.com/robindrew/robindrew-trading-igindex-feed) service is intended as a lightweight subscriber to all the instruments you are interested in from your IG Index account. You configure the various Indices, Currencies, Commodities and Shares you want to trade (or are intending to trade in the near future) and the service does the rest.
 
 * **Persistence**. The service saves every price tick to files (one file per instrument). UTC timestamped, a new file is created every day.
 * **Efficient**. The price ticks are consumed as they come in, to minimise any overhead in the underlying communication with the IG Index servers.
