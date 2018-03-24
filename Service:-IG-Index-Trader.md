@@ -1,1 +1,1 @@
-The IG Index Trader service provides a web interface to the [IG Index REST API](https://labs.ig.com/rest-trading-api-guide). 
+The [IG Index Trader](https://github.com/robindrew/robindrew-trading-igindex-trader) service provides a web interface to the [IG Index REST API](https://labs.ig.com/rest-trading-api-guide). 
