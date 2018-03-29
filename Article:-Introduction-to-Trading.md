@@ -164,12 +164,12 @@ indicators to choose from, although a great many of them are very similar. Keep 
 
 
 ### Backtesting
-A fundamental part of formulating any trading strategy is backtesting - that is applying your strategy to historic data for the instruments you are interested in trading against it.
-You will want to get access to data with as much detail as possible.
+A fundamental part of formulating any trading strategy is backtesting - that is applying your strategy to historic data for the instruments you are interested in trading.
+You will want to get access to data with as much granularity as possible.
 
-* **Tick Data** - this is the best quality data, as it provides every individual price tick. The downside of this data is that it will consume the most disk space
+* **Tick Data** - this is the best quality data, as it provides every individual price tick. This data is the most expensive to acquire and will consume the most disk space
 and/or memory in your software and take the longest time to apply to any strategy.
-* **1 Minute Price Candles** - this is still useful data, aggregating each minute of price activity in to a single price candle. The downside of this data is that you will
+* **1 Minute Price Candles** - this is still useful data, aggregating each minute of price activity in to a single price candle and much easier to get hold of. The downside of this data is that you will
 not know how many ticks occurred in any given minute so it can provide slightly inaccurate results when applied to your strategy. When working with anything other than tick data,
 you should always take a worst-case approach to processing the candle.
 
