@@ -24,7 +24,7 @@ I should point out that a great many FOREX traders actually prefer to use a spre
 There are a number of important aspects to trading that can adversly affect the profits you are expecting to take for any given trade. 
 
 * **Spread** - The money you gain or lose from price movements is 100% yours. The broker makes all its money up front in the form of the spread associated with a trade.
-The lower the liquidity of the instrument you are trading, or the more costly the trade is initiate for the broker in terms of commission etc, the wider the spread will be.
+The lower the liquidity of the instrument you are trading, or the more costly the trade is initiate for the broker in terms of commission etc, the wider the spread will be. Major Forex Pairs and Indices have the tightest spreads.
 * **Margin** - Each trade you enter will have a margin associated with it. That is the amount of money you are required to pay up front to secure the underlying asset,
 while borrowing the remaining amount. The margin is reserved and, although you are unable to trade with it, it is returned in full once the associated position is closed.
 * **Slippage** - When opening or closing a trade, whether you made a profit or a loss, you cannot guarantee the actual price you will get. The difference between the price you
