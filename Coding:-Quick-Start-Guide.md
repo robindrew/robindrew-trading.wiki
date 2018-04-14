@@ -31,7 +31,7 @@ interface IPriceCandle {
 }
 ```
 
-Although bid and ask are specified, it is important to note that most price candle data only consists of mid prices (in which case the bid and ask values will both return the mid). Times are UTC timestamps in milliseconds.
+Although bid and ask are specified, most historic price candle data is only available with mid prices (in which case the bid and ask values will both return the mid). Times are UTC timestamps in milliseconds.
 
 ### Decimals
 You will notice that all decimal prices are passed around as integers with an associated number of decimal places.
