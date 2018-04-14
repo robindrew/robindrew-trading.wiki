@@ -62,13 +62,6 @@ The trading platform provides although the functionality necessary to trade thro
 * **IPositionService** - View account status, open and close trades
 * **IHistoryService** - Access historic prices ticks/candles
 
-There are currently four implementations of the trading platform, with various levels of support:
-
-* **IgTradingPlatform** - trading and streaming prices
-* **FxcmTradingPlatform** - trading and streaming prices
-* **ActivetTickTradingPlatform** - historic and streaming prices
-* **BacktestTradingPlatform** - trading, historic and streaming prices
-
 ```java
 interface ITradingPlatform {
 
@@ -78,5 +71,15 @@ interface ITradingPlatform {
 }
 ```
 
-### Streaming Prices
+There are currently four implementations of the trading platform, with various levels of support:
 
+* **IgTradingPlatform** - trading and streaming prices
+* **FxcmTradingPlatform** - trading and streaming prices
+* **AtTradingPlatform** - historic and streaming prices
+* **BacktestTradingPlatform** - trading, historic and streaming prices
+
+### Streaming Service
+The first step to writing an automated trading application is get access to real-time prices. The **IStreamingService** provides a means of subscribing to the various instruments available and listen to the price ticks.
+
+### Position Service
+Once you have access to the live price ticks for your chosen instruments, you will want to be able to trade them. The **IPositionService** provides access to the current account status, including existing positions. It also allows you to place orders and open and close trades. 
