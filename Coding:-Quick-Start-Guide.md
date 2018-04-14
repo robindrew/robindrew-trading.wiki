@@ -56,16 +56,25 @@ interface ITickPriceCandle extends IPriceCandle {
 ```
 
 ## Trading Platform
-The trading platform provides although the functionality necessary to trade through the **ITradingPlatform** interface. This includes access to live streaming prices, ability to view active positions and place or close trades. 
+The trading platform provides although the functionality necessary to trade through the **ITradingPlatform** interface. It provides the following services:
+
+* **IStreamingService** - Live streaming price ticks
+* **IPositionService** - View account status, open and close trades
+* **IHistoryService** - Access historic prices ticks/candles
+
+There are currently four implementations of the trading platform, with various levels of support:
+
+* IgTradingPlatform
+* FxcmTradingPlatform
+* ActivetTickTradingPlatform
+* BacktestTradingPlatform
 
 ```java
 interface ITradingPlatform {
 
    IStreamingService getStreamingService();
+   IPositionService getPositionService();
    IHistoryService getHistoryService();
-   List<? extends IPosition> getAllPositions();
-   IClosedPosition closePosition(IPosition position);
-   IPosition openPosition(IPositionOrder order);
 }
 ```
 
