@@ -14,4 +14,8 @@ Prices are represented by the IPriceCandle interface. This interface encapsulate
 * Close Time
 
 ### Decimals
-You will notice that all decimal prices are passed around as integers with an associated number of decimal places. This is because integers are easier to process and have no loss of accuracy. There were two alternatives to this approach. The first was to use floats or doubles, however both suffer from arbitrary loss of precision. The second was to use BigDecimals which are accurate, however the cost in terms of memory and slow arithmetic operations make them unusable.
+You will notice that all decimal prices are passed around as integers with an associated number of decimal places.
+* An integer and a byte take up 5 bytes of memory and are sufficient to represent any 9 digit number with an aribrary decimal point.
+* A double (8 bytes) or a float (4 bytes) are the next best alternative, but are subject to arbitrary loss of precision when storing them and especially when performing arithmetic operations.
+* A BigDecimal (144 bytes) provides excellent accuracy but the cost in terms of memory footprint and arithmetic operation speed is orders of magnitude worse.
+
