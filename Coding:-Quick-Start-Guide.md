@@ -31,14 +31,7 @@ interface IPriceCandle {
 }
 ```
 
-* Open Time
-* Open Price (Bid & Ask)
-* High Price (Bid & Ask)
-* Low Price (Bid & Ask)
-* Close Price (Bid & Ask)
-* Close Time
-
-Mid prices are available through the interface too. Indeed although bid and ask are specified, it is important to note that most price candle data only consists of mid prices (in which case the bid and ask values will both return the mid) 
+Although bid and ask are specified, it is important to note that most price candle data only consists of mid prices (in which case the bid and ask values will both return the mid) 
 
 ### Decimals
 You will notice that all decimal prices are passed around as integers with an associated number of decimal places.
@@ -49,7 +42,13 @@ You will notice that all decimal prices are passed around as integers with an as
 ### Price Ticks
 Price ticks are represented by the *ITickPriceCandle* interface. Although price ticks are much simpler than price candles, they still implement the *IPriceCandle* interface for convenience, allowing you to use all the supporting classes for price candles with ticks.
 
-* Time
-* Price (Bid & Ask)
+```java
+interface ITickPriceCandle extends IPriceCandle {
 
+   long getTimestamp();
+   int getMidPrice();
+   int getBidPrice();
+   int getAskPrice();
+}
+```
 
