@@ -13,6 +13,8 @@ Prices are represented by the *IPriceCandle* interface. This interface encapsula
 * Close Price (Bid & Ask)
 * Close Time
 
+Mid prices are available through the interface too. Indeed although bid and ask are specified, it is important to note that most price candle data only consists of mid prices (in which case the bid and ask values will both return the mid) 
+
 ### Decimals
 You will notice that all decimal prices are passed around as integers with an associated number of decimal places.
 * An integer and a byte take up 5 bytes of memory and are sufficient to represent any 9 digit number with an aribrary decimal point.
