@@ -64,10 +64,10 @@ The trading platform provides although the functionality necessary to trade thro
 
 There are currently four implementations of the trading platform, with various levels of support:
 
-* IgTradingPlatform
-* FxcmTradingPlatform
-* ActivetTickTradingPlatform
-* BacktestTradingPlatform
+* **IgTradingPlatform** - trading and streaming prices
+* **FxcmTradingPlatform** - trading and streaming prices
+* **ActivetTickTradingPlatform** - historic and streaming prices
+* **BacktestTradingPlatform** - trading, historic and streaming prices
 
 ```java
 interface ITradingPlatform {
