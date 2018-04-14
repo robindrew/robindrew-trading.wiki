@@ -6,6 +6,31 @@ Dates are always provided in **UTC**. Any data which has been imported from othe
 ### Price Candles
 Prices are represented by the *IPriceCandle* interface. This interface encapsulates a classic price candle:
 
+```java
+interface IPriceCandle {
+
+   int getBidOpenPrice();
+   int getBidHighPrice();
+   int getBidLowPrice();
+   int getBidClosePrice();
+
+   int getAskOpenPrice();
+   int getAskHighPrice();
+   int getAskLowPrice();
+   int getAskClosePrice();
+
+   int getMidOpenPrice();
+   int getMidHighPrice();
+   int getMidLowPrice();
+   int getMidClosePrice();
+
+   int getDecimalPlaces();
+
+   long getOpenTime();
+   long getCloseTime();
+}
+```
+
 * Open Time
 * Open Price (Bid & Ask)
 * High Price (Bid & Ask)
@@ -26,4 +51,5 @@ Price ticks are represented by the *ITickPriceCandle* interface. Although price 
 
 * Time
 * Price (Bid & Ask)
+
 
