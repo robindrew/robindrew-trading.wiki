@@ -4,7 +4,7 @@ There are a few basic concepts to introduce before we start:
 Dates are always provided in **UTC**. Any data which has been imported from other sources has had its dates converted (if necessary) to UTC before it was saved. The services I have written all require dates to be forced to UTC with the system property "-Duser.timezone=UTC".
 
 ### Price Candles
-Prices are represented by the IPriceCandle interface. This interface encapsulates a classic price candle:
+Prices are represented by the *IPriceCandle* interface. This interface encapsulates a classic price candle:
 
 * Open Time
 * Open Price (Bid & Ask)
@@ -20,7 +20,7 @@ You will notice that all decimal prices are passed around as integers with an as
 * A BigDecimal (40 bytes **minimum**) provides excellent accuracy but the cost in terms of memory footprint and arithmetic operation speed is much worse than native types.
 
 ### Price Ticks
-Price ticks are represented by the ITickPriceCandle interface. Although price ticks are much simpler than price candles, they still implement the IPriceCandle interface for convenience, allowing you to use all the supporting classes for price candles with ticks.
+Price ticks are represented by the *ITickPriceCandle* interface. Although price ticks are much simpler than price candles, they still implement the *IPriceCandle* interface for convenience, allowing you to use all the supporting classes for price candles with ticks.
 
 * Time
 * Price (Bid & Ask)
