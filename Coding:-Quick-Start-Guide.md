@@ -40,7 +40,7 @@ You will notice that all decimal prices are passed around as integers with an as
 * A BigDecimal (40 bytes **minimum**) provides excellent accuracy but the cost in terms of memory footprint and arithmetic operation speed is much worse than native types.
 
 ### Price Ticks
-Price ticks are represented by the *ITickPriceCandle* interface. Although price ticks are much simpler than price candles, they still implement the *IPriceCandle* interface for convenience, allowing you to use all the supporting classes for price candles with ticks.
+Price ticks are represented by the *ITickPriceCandle* interface. Although price ticks are much simpler than price candles, they still implement the *IPriceCandle* interface for convenience, allowing you to use the wealth of the supporting classes available for price candles with ticks.
 
 ```java
 interface ITickPriceCandle extends IPriceCandle {
