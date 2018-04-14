@@ -1,7 +1,10 @@
 There are a few basic concepts to introduce before we start:
 
-### Dates
+## Dates
 Dates are always provided in **UTC**. Any data which has been imported from other sources has had its dates converted (if necessary) to UTC before it was saved. The services I have written all require dates to be forced to UTC with the system property "-Duser.timezone=UTC".
+
+## Prices
+There are only two representations of prices currently available, candles and ticks. 
 
 ### Price Candles
 Prices are represented by the *IPriceCandle* interface. This interface encapsulates a classic price candle:
@@ -51,4 +54,20 @@ interface ITickPriceCandle extends IPriceCandle {
    int getAskPrice();
 }
 ```
+
+## Trading Platform
+The trading platform provides although the functionality necessary to trade through the **ITradingPlatform** interface. This includes access to live streaming prices, ability to view active positions and place or close trades. 
+
+```java
+interface ITradingPlatform {
+
+   IStreamingService getStreamingService();
+   IHistoryService getHistoryService();
+   List<? extends IPosition> getAllPositions();
+   IClosedPosition closePosition(IPosition position);
+   IPosition openPosition(IPositionOrder order);
+}
+```
+
+### Streaming Prices
 
