@@ -56,7 +56,7 @@ interface ITickPriceCandle extends IPriceCandle {
 ```
 
 ## Trading Platform
-The trading platform provides although the functionality necessary to trade through the **ITradingPlatform** interface. It provides the following services:
+The trading platform provides all the functionality necessary to trade through the **ITradingPlatform** interface. It provides the following services:
 
 * **IStreamingService** - Live streaming price ticks
 * **IPositionService** - View account status, open and close trades
