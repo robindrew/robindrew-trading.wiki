@@ -73,10 +73,10 @@ interface ITradingPlatform {
 
 There are currently four implementations of the trading platform, with various levels of support:
 
-* **IgTradingPlatform** - trading and streaming prices
-* **FxcmTradingPlatform** - trading and streaming prices
-* **AtTradingPlatform** - historic and streaming prices
-* **BacktestTradingPlatform** - trading, historic and streaming prices
+* **IgTradingPlatform** - trading and streaming prices for use with an IG Index account.
+* **FxcmTradingPlatform** - trading and streaming prices for use with an FXCM account.
+* **AtTradingPlatform** - historic and streaming prices for use with an ActiveTick account.
+* **BacktestTradingPlatform** - trading, historic and streaming prices for backtesting!
 
 ### Streaming Service
 The first step to writing an automated trading application is get access to real-time prices. The **IStreamingService** provides a means of subscribing to the various instruments available and listen to the price ticks.
