@@ -27,7 +27,7 @@ FXCM provides trading at a much finer-grained level than most of its competitors
 * Mini Lot = 10,000 units of base currency
 * Micro Lot = 1,000 units of base currency
 
-As spread betting takes place primarily in pips, a micro lot can be said to be (very) approximately equivalent to 0.07 pips. Although the actual spread you achieve is almost certainly the most important aspect of any trade you place, such small lot sizes can allow you to stagger your entry to or exit from a trade more smoothly.
+As spread betting takes place primarily in pips, a micro lot can be said to be (very) approximately equivalent to 0.07 pips. Although the price and spread you achieve are the most important aspects of any trade you place, such small lot sizes are useful in allowing you to stagger your entry to or exit from a trade more smoothly.
 
 > For example when trading EUR/USD, on IG Index the minimum £/point is 0.5 (50p), on FXCM the minimum £/point is 0.07 (7p)
 
