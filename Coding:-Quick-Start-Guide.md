@@ -93,4 +93,4 @@ This service provides access to your account details including balance and margi
 ### History Service
 When you need to access historic price data for any given instrument, you can access it via the **IHistoryService**. Be aware of the available date ranges and and limitations on the amount of data you can access through the history service for a given provider.
 
-For example, IG Index is particularly poor at providing historic data, with severe limits on the amount of data that can be accessed each month!
+> For example, IG Index is particularly poor at providing historic data, with severe limits on the amount of data that can be accessed each month!
