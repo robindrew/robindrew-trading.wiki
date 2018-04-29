@@ -1,3 +1,17 @@
+In order to backtest any trading strategy you formulate, you need to have access to historic price data. You can then run your strategy against this data to show how it would have performed over recent years, and identify and major issues in the algorithm.
+
+Getting hold of historic data though is not that easy. There are many sources from which you can obtain the data, from expensive platforms such as Bloomberg, to free websites where the quality of the data is questionable. So far I have found the following free sources of data. I would strongly advise you attempt to verify the quality of the data if you do use these sources, as I can not guarantee its accuracy:
+
+### HistData.com
+This site provides one minute ticks on the major currency pairs, indices and commodities. For a trivial fee, you can get direct access to their FTP site, from which you can download tick level data too.
+
+http://www.histdata.com/
+
+As the data is all in a simple CSV text format, it is easy to parse, however it is important to check which timezone the data is in. In this case the dates are in EST so will need to be converted accordingly.
+
+
+### PCF Files
+
 The **PCF** (Price Candle Format) file format is a custom binary format I created for storing price candles. It allows price candles to be read or written very quickly while resulting in files that are orders of magnitude smaller than your typical Excel CSV formatted text file.
 
 Each file contains a months worth of 1 minute price candles sorted in time order. The filename will simply be the date of the contents of the file:
