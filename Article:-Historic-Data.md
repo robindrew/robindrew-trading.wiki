@@ -1,4 +1,4 @@
-In order to backtest any trading strategy you formulate, you need to have access to historic price data. You can then run your strategy against this data to show how it would have performed over recent years, and identify and major issues in the algorithm.
+In order to backtest any trading strategy you formulate, you need to have access to historic price data. You can then run your strategy against this data to find out how it would have performed over recent years, and identify and major issues in the algorithm.
 
 Getting hold of historic data though is not that easy. There are many sources from which you can obtain the data, from expensive platforms such as Bloomberg, to free websites where the quality of the data is questionable. So far I have found the following free sources of data. I would strongly advise you attempt to verify the quality of the data if you do use these sources, as I can not guarantee its accuracy:
 
