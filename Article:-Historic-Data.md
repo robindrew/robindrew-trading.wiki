@@ -22,9 +22,9 @@ I have created my own binary file formats for storing price data:
 * **PCF Format** - One minute price ticks, one months worth per file.
 * **PTF Format** - Individual price ticks, one days worth per file.
 
-My main motivation for this was for speed of backtesting. Reading millions of price ticks from text files is not very efficient! I wanted to provide a way to store the data in a binary format that could be read and written as quickly as possible. The two formats I developed are very similar and use the same simple techniques to simultaneously compress them and make them faster to access.
+My main motivation for this was for speed of backtesting. Reading millions of price ticks from text files is not very efficient! I wanted to provide a way to store the data in a binary format that could be read and written as quickly as possible. The two formats I developed are very similar and use the same simple techniques to simultaneously compress the data and make them faster to access.
 
-The resulting files are actually very similar in size to the gzip compressed text file from which they are typically generated - however they are 10 times faster to access!
+The resulting files are actually very similar in size to the gzip compressed text file from which they were generated - however they are 10 times faster to access!
 
 Why not use a database?
 
