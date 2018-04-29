@@ -9,6 +9,13 @@ http://www.histdata.com/
 
 As the data is all in a simple CSV text format, it is easy to parse, however it is important to check which timezone the data is in. In this case the dates are in EST so will need to be converted accordingly.
 
+### FXCM
+The team at FXCM have helpfully uploaded a good selection of price candle and tick data to github.
+
+* Tick Data - https://github.com/fxcm/FXCMTickData
+* Price Candles - https://github.com/fxcm/FXCMTimeSeriesData
+
+
 ## PCF & PTF File Formats
 I have created my own binary file formats for storing price data:
 
