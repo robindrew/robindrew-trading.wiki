@@ -34,11 +34,11 @@ Why not use a database?
 
 It is obvious that a database still provides a wealth of useful data access and manipulation features, so I intend to provide JDBC tooling to persist tick and candle in the future.
 
-### PCF Files
+### PCF Format
 
-The **PCF** (Price Candle Format) file format is a custom binary format I created for storing price candles. It allows price candles to be read or written very quickly while resulting in files that are orders of magnitude smaller than your typical Excel CSV formatted text file.
+The **PCF** (Price Candle Format) file format is for efficiently storing one-minute price candles.
 
-Each file contains a months worth of 1 minute price candles sorted in time order. The filename will simply be the date of the contents of the file:
+Each file contains a months worth of one-minute price candles sorted in time order. The filename will simply be the date of the contents of the file:
 
 <blockquote>
 For example: 2016-03-24.pcf
