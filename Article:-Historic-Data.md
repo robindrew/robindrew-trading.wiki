@@ -9,6 +9,15 @@ http://www.histdata.com/
 
 As the data is all in a simple CSV text format, it is easy to parse, however it is important to check which timezone the data is in. In this case the dates are in EST so will need to be converted accordingly.
 
+## PCF & PTF File Formats
+I have created my own file formats for storing price data:
+
+* PCF Format - One minute price ticks, one months worth per file.
+* PTF Format - Individual price ticks, one days worth per file.
+
+My main motivation for this was for speed of backtesting. Reading millions of price ticks from text files is not very efficient! I wanted to provide a way to store the data in a binary format that could be read and written as quickly as possible. The two formats I developed are very similar and use the same simple techniques to simultaneously compress them and make them faster to access.
+
+The resulting files are actually very similar in size to the gzip compressed text file from which they are typically generated - however they are 10 times faster to access!
 
 ### PCF Files
 
