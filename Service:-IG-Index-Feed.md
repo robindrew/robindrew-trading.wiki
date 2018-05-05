@@ -1,5 +1,0 @@
-The [IG Index Feed](https://github.com/robindrew/robindrew-trading-igindex-feed) service is intended as a lightweight subscriber to all the instruments you are interested in from your IG Index account. You configure the various Indices, Currencies, Commodities and Shares you want to trade (or are intending to trade in the near future) and the service does the rest.
-
-* **Persistence**. The service saves every price tick to files (one file per instrument). UTC timestamped, a new file is created every day.
-* **Efficiency**. The price ticks are consumed as they come in, to minimise any overhead in the underlying communication with the IG Index servers. File writing is done asynchronously in batches.
-* **Separation**. This service is dedicated to price ticks so that any other functionality you write is separate. It is likely you will want to frequently stop and restart any strategy you are developing, however this service can run continuously in the background, so you do not lose any price ticks.
