@@ -3,7 +3,7 @@ Backtesting is an essential part of algorithmic trading. This particular part of
 1. Price Data Files
 2. Trading Strategy
 
-Obviously you can not perform any backtesting without historic price data to test against, however sourcing this is relatively straight forward. Most importantly though you will need to the strategy to be backtested!
+Although you can not perform any backtesting without historic price data to test against, sourcing it is relatively straight forward. Importantly though you will need to the strategy to be backtested. There are a few simplistic strategies included in the api to get you started, but do not use them to trade with!
 
 ### Simple Example
 
