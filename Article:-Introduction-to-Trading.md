@@ -18,7 +18,7 @@ Because of this, spread betting is officially classed as gambling, so currently 
 Due to the fact that the two are so similar, and given the stigma attached to the term 'Betting', I will use the term 'Trading' for the rest of this article although I am
 strictly speaking referring to spread betting.
 
-I should point out that a great many FOREX traders actually prefer to use a spread betting platform for trading. The spreads are very tight these days and are comparable to those you get from a broker. Spread betting is simpler and the profits are tax free.
+I should point out that a great many FOREX traders actually prefer to use a spread betting platform for trading. The spreads are very tight these days and are comparable to those you get from a broker. Spread betting is simpler and also the profits are tax free if it is not your primary source of income.
 
 ### The Cost of Trading
 There are a number of important aspects to trading that can adversly affect the profits you are expecting to take for any given trade. 
